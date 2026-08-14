@@ -1,0 +1,3102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FSTT ISTN Q-KOLEKSI | Edukasi Publikasi Ilmiah</title>
+
+<meta name="description"
+content="FSTT ISTN Q-KOLEKSI - Edukasi jurnal internasional Q1 dan Q2, scope, APC, SCImago dan tips publikasi ilmiah.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --steel:#4682B4;
+  --steel-dark:#24577f;
+  --steel-light:#eaf5ff;
+  --coral:#ff6f61;
+  --coral-dark:#e95345;
+  --coral-light:#fff0ed;
+  --yellow:#ffd166;
+  --green:#24a866;
+  --purple:#8067d8;
+  --white:#ffffff;
+  --bg:#f5f9fd;
+  --bg2:#eef6fc;
+  --text:#1c2b39;
+  --muted:#667788;
+  --border:#dce8f2;
+  --shadow:0 15px 40px rgba(35,76,110,.12);
+  --radius:22px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"Plus Jakarta Sans",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  transition:.3s ease;
+}
+
+body.dark{
+  --white:#162432;
+  --bg:#0d1821;
+  --bg2:#112330;
+  --text:#edf6ff;
+  --muted:#aebdca;
+  --border:#29404f;
+  --steel-light:#173143;
+  --coral-light:#3a2422;
+  --shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button,
+input,
+select{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+.container{
+  width:min(1180px,92%);
+  margin:auto;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--border);
+}
+
+body.dark .navbar{
+  background:rgba(22,36,50,.93);
+}
+
+.nav-inner{
+  min-height:74px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-family:Poppins,sans-serif;
+  font-weight:800;
+  color:var(--steel-dark);
+  line-height:1.15;
+}
+
+body.dark .brand{
+  color:#8dccff;
+}
+
+.brand-logo{
+  width:45px;
+  height:45px;
+  display:grid;
+  place-items:center;
+  color:white;
+  font-size:20px;
+  border-radius:14px;
+  background:linear-gradient(135deg,var(--steel),var(--coral));
+  box-shadow:0 8px 22px rgba(70,130,180,.3);
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.nav-links a{
+  font-size:13px;
+  font-weight:700;
+  color:var(--muted);
+  transition:.2s;
+}
+
+.nav-links a:hover{
+  color:var(--coral);
+}
+
+.nav-actions{
+  display:flex;
+  gap:8px;
+}
+
+.theme-btn,
+.menu-btn{
+  width:42px;
+  height:42px;
+  border:0;
+  border-radius:12px;
+  background:var(--steel-light);
+  color:var(--steel-dark);
+}
+
+.menu-btn{
+  display:none;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  min-height:680px;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 90% 10%,rgba(255,111,97,.24),transparent 27%),
+    radial-gradient(circle at 5% 90%,rgba(70,130,180,.2),transparent 30%),
+    linear-gradient(135deg,#eaf6ff,#fff,#fff2ef);
+}
+
+body.dark .hero{
+  background:
+    radial-gradient(circle at 90% 10%,rgba(255,111,97,.15),transparent 27%),
+    radial-gradient(circle at 5% 90%,rgba(70,130,180,.16),transparent 30%),
+    #0f1d28;
+}
+
+.hero-content{
+  padding:90px 0;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:60px;
+  align-items:center;
+}
+
+.eyebrow{
+  display:inline-flex;
+  padding:8px 15px;
+  border-radius:50px;
+  background:rgba(70,130,180,.12);
+  color:var(--steel-dark);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.5px;
+  margin-bottom:20px;
+}
+
+body.dark .eyebrow{
+  color:#9bd3ff;
+}
+
+.hero h1{
+  font-family:Poppins,sans-serif;
+  font-size:clamp(42px,6vw,75px);
+  line-height:1.04;
+  letter-spacing:-3px;
+  margin-bottom:20px;
+}
+
+.hero h1 span{
+  display:block;
+  color:var(--coral);
+}
+
+.hero-subtitle{
+  max-width:720px;
+  color:var(--muted);
+  font-size:clamp(16px,2vw,21px);
+  margin-bottom:25px;
+}
+
+.hero-meta{
+  display:grid;
+  gap:7px;
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:28px;
+}
+
+.hero-meta strong{
+  color:var(--text);
+}
+
+.hero-buttons{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:0;
+  border-radius:13px;
+  padding:12px 18px;
+  font-weight:800;
+  font-size:13px;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+}
+
+.btn-primary{
+  color:white;
+  background:var(--steel);
+  box-shadow:0 10px 25px rgba(70,130,180,.25);
+}
+
+.btn-primary:hover{
+  background:var(--steel-dark);
+}
+
+.btn-coral{
+  color:white;
+  background:var(--coral);
+}
+
+.btn-outline{
+  color:var(--text);
+  background:transparent;
+  border:1px solid var(--border);
+}
+
+/* HERO DASHBOARD */
+
+.hero-visual{
+  position:relative;
+}
+
+.dashboard{
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:30px;
+  padding:25px;
+  box-shadow:var(--shadow);
+  transform:rotate(2deg);
+  animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{
+    transform:translateY(0) rotate(2deg);
+  }
+  50%{
+    transform:translateY(-10px) rotate(2deg);
+  }
+}
+
+.dashboard-header{
+  display:flex;
+  justify-content:space-between;
+  padding-bottom:17px;
+  margin-bottom:18px;
+  border-bottom:1px solid var(--border);
+}
+
+.dashboard-title{
+  font-family:Poppins,sans-serif;
+  font-weight:800;
+}
+
+.live{
+  color:var(--green);
+  font-size:11px;
+  font-weight:800;
+}
+
+.q-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.q-card{
+  padding:20px;
+  text-align:center;
+  border-radius:18px;
+}
+
+.q-card.q1{
+  color:#168347;
+  background:#e5f8eb;
+}
+
+.q-card.q2{
+  color:#9a7300;
+  background:#fff5ce;
+}
+
+.q-card strong{
+  display:block;
+  font-family:Poppins,sans-serif;
+  font-size:40px;
+}
+
+.q-card span{
+  font-size:11px;
+  font-weight:800;
+}
+
+.dashboard-info{
+  margin-top:13px;
+  padding:14px;
+  border-radius:14px;
+  background:var(--steel-light);
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* ================= SECTION ================= */
+
+section{
+  padding:90px 0;
+}
+
+.section-header{
+  max-width:760px;
+  text-align:center;
+  margin:0 auto 45px;
+}
+
+.section-label{
+  color:var(--coral);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:800;
+  margin-bottom:8px;
+}
+
+.section-header h2{
+  font-family:Poppins,sans-serif;
+  font-size:clamp(29px,4vw,44px);
+  line-height:1.2;
+  margin-bottom:13px;
+}
+
+.section-header p{
+  color:var(--muted);
+}
+
+/* ================= ABOUT ================= */
+
+.about-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.info-card{
+  padding:28px;
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+.icon-box{
+  width:52px;
+  height:52px;
+  display:grid;
+  place-items:center;
+  border-radius:15px;
+  background:var(--coral-light);
+  color:var(--coral);
+  font-size:23px;
+  margin-bottom:16px;
+}
+
+.info-card h3{
+  font-family:Poppins,sans-serif;
+  margin-bottom:8px;
+}
+
+.info-card p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* ================= WARNING ================= */
+
+.warning{
+  margin-top:25px;
+  padding:22px;
+  border-radius:20px;
+  display:flex;
+  gap:15px;
+  align-items:flex-start;
+  color:#6c4f00;
+  background:linear-gradient(135deg,#fff7dc,#fff0e7);
+  border:1px solid #f0d27c;
+}
+
+body.dark .warning{
+  color:#ffe6a0;
+  background:#302a18;
+  border-color:#6d5d2e;
+}
+
+.warning-icon{
+  font-size:28px;
+  flex-shrink:0;
+}
+
+.warning strong{
+  display:block;
+  margin-bottom:5px;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+  padding:45px 0;
+  background:var(--steel);
+  color:white;
+}
+
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.stat{
+  text-align:center;
+}
+
+.stat strong{
+  display:block;
+  font-family:Poppins,sans-serif;
+  font-size:40px;
+}
+
+.stat span{
+  font-size:12px;
+  opacity:.9;
+}
+
+/* ================= JOURNAL ================= */
+
+.journal-section{
+  background:var(--bg2);
+}
+
+.filters{
+  display:grid;
+  grid-template-columns:1.5fr .7fr .9fr;
+  gap:12px;
+  margin-bottom:22px;
+}
+
+.input,
+.select{
+  width:100%;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:14px 16px;
+  outline:none;
+  color:var(--text);
+  background:var(--white);
+}
+
+.input:focus,
+.select:focus{
+  border-color:var(--steel);
+  box-shadow:0 0 0 3px rgba(70,130,180,.1);
+}
+
+.result-count{
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:18px;
+}
+
+.journal-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.journal-card{
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:24px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  transition:.25s;
+  animation:cardIn .4s ease;
+}
+
+.journal-card:hover{
+  transform:translateY(-5px);
+}
+
+@keyframes cardIn{
+  from{
+    opacity:0;
+    transform:translateY(12px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.journal-top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  margin-bottom:15px;
+}
+
+.journal-title{
+  font-family:Poppins,sans-serif;
+  font-size:18px;
+  font-weight:800;
+  line-height:1.35;
+}
+
+.journal-country{
+  color:var(--muted);
+  font-size:11px;
+  margin-top:5px;
+}
+
+.badge{
+  flex-shrink:0;
+  width:55px;
+  height:55px;
+  display:grid;
+  place-items:center;
+  border-radius:16px;
+  font-family:Poppins,sans-serif;
+  font-weight:800;
+}
+
+.badge.q1{
+  color:#168347;
+  background:#e5f8eb;
+}
+
+.badge.q2{
+  color:#9a7300;
+  background:#fff5ce;
+}
+
+.journal-scope{
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:16px;
+}
+
+.journal-details{
+  display:grid;
+  gap:9px;
+  margin-bottom:20px;
+}
+
+.detail{
+  padding:11px 13px;
+  border-radius:12px;
+  background:var(--steel-light);
+  font-size:12px;
+}
+
+.detail-label{
+  display:block;
+  color:var(--steel-dark);
+  font-size:10px;
+  font-weight:800;
+  text-transform:uppercase;
+  margin-bottom:2px;
+}
+
+body.dark .detail-label{
+  color:#92cdf4;
+}
+
+.journal-actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:auto;
+}
+
+.journal-actions .btn{
+  padding:9px 12px;
+  font-size:11px;
+}
+
+.empty{
+  grid-column:1/-1;
+  padding:55px;
+  text-align:center;
+  color:var(--muted);
+  border:1px dashed var(--border);
+  background:var(--white);
+  border-radius:20px;
+}
+
+/* ================= EDUCATION ================= */
+
+.edu-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.edu-card{
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:19px;
+  padding:22px;
+}
+
+.edu-number{
+  width:38px;
+  height:38px;
+  display:grid;
+  place-items:center;
+  border-radius:11px;
+  background:var(--steel);
+  color:white;
+  font-weight:800;
+  margin-bottom:14px;
+}
+
+.edu-card h3{
+  font-family:Poppins,sans-serif;
+  font-size:16px;
+  margin-bottom:7px;
+}
+
+.edu-card p{
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* ================= APC ================= */
+
+.apc-grid{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:15px;
+}
+
+.apc-card{
+  padding:22px 17px;
+  text-align:center;
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:18px;
+}
+
+.apc-icon{
+  font-size:30px;
+  margin-bottom:9px;
+}
+
+.apc-card h3{
+  font-size:15px;
+  margin-bottom:6px;
+}
+
+.apc-card p{
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* ================= TIPS ================= */
+
+.timeline{
+  max-width:850px;
+  margin:auto;
+  position:relative;
+}
+
+.timeline:before{
+  content:"";
+  position:absolute;
+  top:0;
+  bottom:0;
+  left:20px;
+  width:2px;
+  background:var(--border);
+}
+
+.step{
+  position:relative;
+  padding-left:65px;
+  margin-bottom:30px;
+}
+
+.step-number{
+  position:absolute;
+  left:0;
+  top:0;
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  color:white;
+  background:var(--steel);
+  border:4px solid var(--bg);
+  font-weight:800;
+}
+
+.step h3{
+  font-family:Poppins,sans-serif;
+  margin-bottom:3px;
+}
+
+.step p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* ================= CHECKLIST ================= */
+
+.checklist{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+  margin-top:30px;
+}
+
+.check{
+  padding:15px;
+  border-radius:14px;
+  background:var(--white);
+  border:1px solid var(--border);
+  font-size:13px;
+}
+
+.check span{
+  color:var(--green);
+  font-weight:900;
+  margin-right:7px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact-box{
+  padding:45px;
+  border-radius:28px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:30px;
+  align-items:center;
+  color:white;
+  background:linear-gradient(135deg,var(--steel),var(--steel-dark));
+  box-shadow:var(--shadow);
+}
+
+.contact-box h2{
+  font-family:Poppins,sans-serif;
+  font-size:32px;
+  margin-bottom:9px;
+}
+
+.contact-box p{
+  opacity:.9;
+}
+
+.contact-info{
+  display:grid;
+  gap:9px;
+}
+
+.contact-item{
+  padding:12px 14px;
+  background:rgba(255,255,255,.1);
+  border-radius:12px;
+  font-size:12px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+  padding:35px 0;
+  text-align:center;
+  color:#b8c9d5;
+  background:#132431;
+  font-size:12px;
+}
+
+footer strong{
+  color:white;
+}
+
+/* ================= TOP BUTTON ================= */
+
+.top-btn{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:900;
+  width:46px;
+  height:46px;
+  border:0;
+  border-radius:14px;
+  color:white;
+  background:var(--coral);
+  box-shadow:0 10px 25px rgba(255,111,97,.3);
+  display:none;
+}
+
+.top-btn.show{
+  display:block;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1050px){
+
+  .hero-content{
+    grid-template-columns:1fr;
+  }
+
+  .hero-visual{
+    width:min(600px,100%);
+    margin:auto;
+  }
+
+  .edu-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .apc-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+@media(max-width:800px){
+
+  .menu-btn{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:74px;
+    left:0;
+    right:0;
+    display:none;
+    flex-direction:column;
+    padding:22px;
+    background:var(--white);
+    border-bottom:1px solid var(--border);
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+  .filters{
+    grid-template-columns:1fr;
+  }
+
+  .journal-grid,
+  .about-grid,
+  .contact-box,
+  .checklist{
+    grid-template-columns:1fr;
+  }
+
+  .stats-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .apc-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:520px){
+
+  section{
+    padding:65px 0;
+  }
+
+  .hero-content{
+    padding:70px 0;
+  }
+
+  .hero h1{
+    font-size:43px;
+    letter-spacing:-2px;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+  }
+
+  .hero-buttons .btn{
+    width:100%;
+  }
+
+  .stats-grid,
+  .edu-grid,
+  .apc-grid{
+    grid-template-columns:1fr;
+  }
+
+  .journal-actions .btn{
+    flex:1;
+  }
+
+  .contact-box{
+    padding:30px 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<header class="navbar">
+
+  <div class="container nav-inner">
+
+    <a href="#beranda" class="brand">
+      <span class="brand-logo">Q</span>
+      <span>
+        FSTT ISTN<br>
+        Q-KOLEKSI
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#jurnal">Daftar Jurnal</a>
+      <a href="#apc">Edukasi APC</a>
+      <a href="#tips">Tips Submit</a>
+      <a href="#kontak">Kontak</a>
+
+    </nav>
+
+    <div class="nav-actions">
+
+      <button
+        class="theme-btn"
+        id="themeBtn"
+        title="Mode gelap/terang">
+        ☾
+      </button>
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        title="Menu">
+        ☰
+      </button>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<main>
+
+<section class="hero" id="beranda">
+
+  <div class="container hero-content">
+
+    <div>
+
+      <div class="eyebrow">
+        📚 MEDIA EDUKASI PUBLIKASI ILMIAH
+      </div>
+
+      <h1>
+        FSTT ISTN
+        <span>Q-KOLEKSI</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Edukasi Publikasi Ilmiah:
+        Jurnal INTERNASIONAL, Scope, Quartile,
+        dan APC.
+      </p>
+
+      <div class="hero-meta">
+
+        <div>
+          🎓 <strong>Hasil Karya PKL SMK</strong>
+          di Labkom FSTT ISTN
+        </div>
+
+        <div>
+          🏫 <strong>SMK NASIONAL DEPOK</strong>
+        </div>
+
+        <div>
+          👨‍🎓 Penulis:
+          <strong>Naufal Aldiansyah.P</strong>
+        </div>
+
+        <div>
+          👨‍🏫 Pembimbing:
+          <strong>Riadi Marta Dinata</strong>
+        </div>
+
+        <div>
+          💻 Labkom SI/TIF FSTT ISTN
+        </div>
+
+      </div>
+
+      <div class="hero-buttons">
+
+        <a href="#jurnal" class="btn btn-primary">
+          🔎 Lihat Daftar Jurnal
+        </a>
+
+        <a href="#tentang" class="btn btn-outline">
+          📖 Pelajari Dahulu
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="hero-visual">
+
+      <div class="dashboard">
+
+        <div class="dashboard-header">
+
+          <div class="dashboard-title">
+            Q-KOLEKSI 2025
+          </div>
+
+          <div class="live">
+            ● DATA EDUKASI
+          </div>
+
+        </div>
+
+        <div class="q-grid">
+
+          <div class="q-card q1">
+            <strong>Q1</strong>
+            <span>Quartile 1</span>
+          </div>
+
+          <div class="q-card q2">
+            <strong>Q2</strong>
+            <span>Quartile 2</span>
+          </div>
+
+        </div>
+
+        <div class="dashboard-info">
+          📊 Koleksi jurnal berdasarkan data yang
+          diberikan dalam sumber proyek.
+        </div>
+
+        <div class="dashboard-info">
+          ⚠️ Q1/Q2 di website ini merujuk pada
+          <strong>quartile SCImago/SJR</strong>,
+          bukan SINTA 1/SINTA 2.
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     TENTANG
+========================================================= -->
+
+<section id="tentang">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Tentang Program
+      </div>
+
+      <h2>
+        Belajar Memilih Jurnal dengan Lebih Cerdas
+      </h2>
+
+      <p>
+        Website ini dibuat sebagai hasil karya PKL
+        untuk membantu siswa, mahasiswa dan civitas
+        akademika memahami proses pemilihan target jurnal.
+      </p>
+
+    </div>
+
+
+    <div class="about-grid">
+
+      <article class="info-card">
+
+        <div class="icon-box">🎓</div>
+
+        <h3>
+          Tujuan Website
+        </h3>
+
+        <p>
+          Membantu pengguna memahami pemilihan jurnal
+          berdasarkan bidang, scope, quartile, website
+          resmi dan informasi APC.
+        </p>
+
+      </article>
+
+
+      <article class="info-card">
+
+        <div class="icon-box">🔎</div>
+
+        <h3>
+          Apa Itu Q1 dan Q2?
+        </h3>
+
+        <p>
+          Q1 dan Q2 adalah kelompok quartile dalam
+          pemeringkatan jurnal seperti SCImago Journal
+          Rank. Q1 merupakan kelompok quartile tertinggi,
+          sedangkan Q2 merupakan kelompok kedua.
+        </p>
+
+      </article>
+
+
+      <article class="info-card">
+
+        <div class="icon-box">🇮🇩</div>
+
+        <h3>
+          Q Bukan SINTA
+        </h3>
+
+        <p>
+          Penting untuk dipahami bahwa Q1/Q2 SCImago
+          bukan SINTA 1/SINTA 2. SINTA adalah sistem
+          informasi dan pemeringkatan publikasi ilmiah
+          Indonesia.
+        </p>
+
+      </article>
+
+
+      <article class="info-card">
+
+        <div class="icon-box">📚</div>
+
+        <h3>
+          Media Edukasi
+        </h3>
+
+        <p>
+          Website bukan sumber resmi akreditasi,
+          bukan jaminan artikel diterima dan bukan
+          promosi jurnal. Data perlu diverifikasi
+          ulang sebelum digunakan.
+        </p>
+
+      </article>
+
+    </div>
+
+
+    <div class="warning">
+
+      <div class="warning-icon">
+        ⚠️
+      </div>
+
+      <div>
+
+        <strong>
+          Peringatan Akademik
+        </strong>
+
+        Informasi APC, scope dan status quartile
+        dapat berubah sewaktu-waktu. Website ini
+        hanya media edukasi.
+
+        <br>
+
+        Penulis wajib memverifikasi ulang melalui
+        laman resmi jurnal dan portal SCImago
+        sebelum melakukan submit artikel.
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     STATISTIK
+========================================================= -->
+
+<section class="stats">
+
+  <div class="container stats-grid">
+
+    <div class="stat">
+      <strong id="totalJournals">30</strong>
+      <span>Data jurnal dalam koleksi</span>
+    </div>
+
+    <div class="stat">
+      <strong id="totalQ1">0</strong>
+      <span>Jurnal Q1</span>
+    </div>
+
+    <div class="stat">
+      <strong id="totalQ2">0</strong>
+      <span>Jurnal Q2</span>
+    </div>
+
+    <div class="stat">
+      <strong>100%</strong>
+      <span>Perlu verifikasi sebelum submit</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     DAFTAR JURNAL
+========================================================= -->
+
+<section class="journal-section" id="jurnal">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Koleksi Jurnal
+      </div>
+
+      <h2>
+        Daftar Jurnal Q1 & Q2
+      </h2>
+
+      <p>
+        Gunakan pencarian dan filter untuk menemukan
+        jurnal berdasarkan nama, scope atau bidang riset.
+      </p>
+
+    </div>
+
+
+    <div class="warning">
+
+      <div class="warning-icon">
+        ℹ️
+      </div>
+
+      <div>
+
+        <strong>
+          Status Data
+        </strong>
+
+        Data jurnal pada halaman ini berasal dari
+        data yang diberikan untuk proyek website.
+        Informasi tersebut bukan database live.
+
+        <br>
+
+        <strong>
+          Data perlu diverifikasi ulang melalui
+          website resmi jurnal.
+        </strong>
+
+      </div>
+
+    </div>
+
+    <br>
+
+
+    <div class="filters">
+
+      <input
+        type="search"
+        id="searchInput"
+        class="input"
+        placeholder="🔎 Cari nama jurnal, scope, AI, Big Data...">
+
+      <select id="quartileFilter" class="select">
+
+        <option value="all">
+          Semua Quartile
+        </option>
+
+        <option value="Q1">
+          Q1
+        </option>
+
+        <option value="Q2">
+          Q2
+        </option>
+
+      </select>
+
+
+      <select id="fieldFilter" class="select">
+
+        <option value="all">
+          Semua Bidang
+        </option>
+
+        <option value="Big Data">
+          Big Data
+        </option>
+
+        <option value="AI / Machine Learning">
+          AI / Machine Learning
+        </option>
+
+        <option value="Information Systems">
+          Information Systems
+        </option>
+
+        <option value="Accounting / Finance">
+          Accounting / Finance
+        </option>
+
+        <option value="Management">
+          Management
+        </option>
+
+        <option value="Cloud / Computing">
+          Cloud / Computing
+        </option>
+
+        <option value="Data Science">
+          Data Science
+        </option>
+
+        <option value="Security">
+          Security
+        </option>
+
+        <option value="Engineering">
+          Engineering
+        </option>
+
+        <option value="Logistics">
+          Logistics
+        </option>
+
+        <option value="Digital Policy">
+          Digital Policy
+        </option>
+
+      </select>
+
+    </div>
+
+
+    <div class="result-count" id="resultCount">
+      Menampilkan data...
+    </div>
+
+
+    <div
+      class="journal-grid"
+      id="journalGrid">
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     EDUKASI
+========================================================= -->
+
+<section>
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Edukasi Dasar
+      </div>
+
+      <h2>
+        Istilah Penting dalam Publikasi
+      </h2>
+
+      <p>
+        Pahami beberapa istilah berikut sebelum
+        menentukan target jurnal.
+      </p>
+
+    </div>
+
+
+    <div class="edu-grid">
+
+      <article class="edu-card">
+
+        <div class="edu-number">
+          01
+        </div>
+
+        <h3>
+          Q1 / Q2
+        </h3>
+
+        <p>
+          Quartile jurnal dalam sistem pemeringkatan
+          seperti SCImago/SJR. Q1 berada pada kelompok
+          tertinggi.
+        </p>
+
+      </article>
+
+
+      <article class="edu-card">
+
+        <div class="edu-number">
+          02
+        </div>
+
+        <h3>
+          Scope
+        </h3>
+
+        <p>
+          Scope adalah cakupan bidang dan topik
+          penelitian yang menjadi fokus sebuah jurnal.
+        </p>
+
+      </article>
+
+
+      <article class="edu-card">
+
+        <div class="edu-number">
+          03
+        </div>
+
+        <h3>
+          APC
+        </h3>
+
+        <p>
+          Article Processing Charge adalah biaya
+          pemrosesan artikel yang mungkin dikenakan
+          penerbit.
+        </p>
+
+      </article>
+
+
+      <article class="edu-card">
+
+        <div class="edu-number">
+          04
+        </div>
+
+        <h3>
+          Website Resmi
+        </h3>
+
+        <p>
+          Gunakan website resmi penerbit untuk
+          memeriksa scope, author guidelines,
+          submission dan APC.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     APC
+========================================================= -->
+
+<section id="apc" class="journal-section">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Edukasi APC
+      </div>
+
+      <h2>
+        Mengenal Article Processing Charge
+      </h2>
+
+      <p>
+        Tidak semua jurnal menggunakan model biaya
+        yang sama.
+      </p>
+
+    </div>
+
+
+    <div class="apc-grid">
+
+      <article class="apc-card">
+
+        <div class="apc-icon">
+          🆓
+        </div>
+
+        <h3>
+          Gratis
+        </h3>
+
+        <p>
+          Tidak terdapat APC untuk model publikasi
+          tertentu. Tetap lakukan konfirmasi.
+        </p>
+
+      </article>
+
+
+      <article class="apc-card">
+
+        <div class="apc-icon">
+          💳
+        </div>
+
+        <h3>
+          Berbayar
+        </h3>
+
+        <p>
+          Penulis dapat dikenakan biaya setelah
+          artikel diterima.
+        </p>
+
+      </article>
+
+
+      <article class="apc-card">
+
+        <div class="apc-icon">
+          🔀
+        </div>
+
+        <h3>
+          Hybrid
+        </h3>
+
+        <p>
+          Dapat memiliki jalur subscription dan
+          opsi Open Access berbayar.
+        </p>
+
+      </article>
+
+
+      <article class="apc-card">
+
+        <div class="apc-icon">
+          🎟️
+        </div>
+
+        <h3>
+          Waiver
+        </h3>
+
+        <p>
+          Penerbit tertentu menyediakan pembebasan
+          atau pengurangan biaya.
+        </p>
+
+      </article>
+
+
+      <article class="apc-card">
+
+        <div class="apc-icon">
+          ✉️
+        </div>
+
+        <h3>
+          Konfirmasi
+        </h3>
+
+        <p>
+          Bila informasi tidak jelas, hubungi
+          jurnal melalui kontak resminya.
+        </p>
+
+      </article>
+
+    </div>
+
+
+    <div class="warning">
+
+      <div class="warning-icon">
+        💰
+      </div>
+
+      <div>
+
+        <strong>
+          Jangan mengarang APC
+        </strong>
+
+        Jika APC tidak ditemukan secara eksplisit
+        pada sumber resmi, gunakan keterangan:
+
+        <br><br>
+
+        “APC tidak ditemukan secara eksplisit pada
+        sumber resmi. Penulis wajib memeriksa laman
+        jurnal terbaru.”
+
+        <br><br>
+
+        <strong>
+          APC dapat berubah sewaktu-waktu.
+        </strong>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     TIPS SUBMIT
+========================================================= -->
+
+<section id="tips">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Tips Submit
+      </div>
+
+      <h2>
+        Panduan Sebelum Submit Artikel
+      </h2>
+
+      <p>
+        Gunakan langkah berikut sebagai panduan
+        sederhana untuk persiapan publikasi.
+      </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+      <div class="step">
+
+        <div class="step-number">
+          1
+        </div>
+
+        <h3>
+          Tentukan Topik Penelitian
+        </h3>
+
+        <p>
+          Pastikan masalah, metode dan kontribusi
+          penelitian sudah jelas.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">
+          2
+        </div>
+
+        <h3>
+          Cocokkan Scope
+        </h3>
+
+        <p>
+          Baca aims & scope jurnal secara langsung
+          dan cocokkan dengan topik artikel.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">
+          3
+        </div>
+
+        <h3>
+          Periksa Quartile
+        </h3>
+
+        <p>
+          Periksa status Q1/Q2 melalui SCImago
+          terbaru sebelum menentukan target.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">
+          4
+        </div>
+
+        <h3>
+          Baca Author Guidelines
+        </h3>
+
+        <p>
+          Periksa template, format, jumlah kata,
+          referensi dan struktur artikel.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">
+          5
+        </div>
+
+        <h3>
+          Periksa APC
+        </h3>
+
+        <p>
+          Periksa biaya langsung dari website
+          resmi penerbit atau jurnal.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">
+          6
+        </div>
+
+        <h3>
+          Periksa Link Submission
+        </h3>
+
+        <p>
+          Pastikan sistem submission benar-benar
+          berasal dari website resmi jurnal.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">
+          7
+        </div>
+
+        <h3>
+          Submit Secara Etis
+        </h3>
+
+        <p>
+          Jangan mengirim artikel yang sama ke
+          beberapa jurnal secara bersamaan.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="checklist">
+
+      <div class="check">
+        <span>✓</span>
+        Topik sesuai scope
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        Template sudah sesuai
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        Quartile sudah diperiksa
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        APC sudah diverifikasi
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        Website resmi sudah diperiksa
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        Tidak menggunakan jurnal predator
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        Tidak submit simultan
+      </div>
+
+      <div class="check">
+        <span>✓</span>
+        Referensi dan manuskrip sudah diperiksa
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     DISCLAIMER
+========================================================= -->
+
+<section class="journal-section">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Disclaimer
+      </div>
+
+      <h2>
+        Verifikasi Tetap Wajib
+      </h2>
+
+    </div>
+
+
+    <div class="warning">
+
+      <div class="warning-icon">
+        🚨
+      </div>
+
+      <div>
+
+        <strong>
+          Peringatan Akademik
+        </strong>
+
+        Informasi APC, scope dan status akreditasi
+        dapat berubah sewaktu-waktu.
+
+        <br><br>
+
+        Website ini hanya media edukasi.
+
+        <br><br>
+
+        Website ini bukan sumber resmi akreditasi,
+        bukan sumber resmi biaya publikasi dan
+        bukan jaminan penerimaan artikel.
+
+        <br><br>
+
+        <strong>
+          Data perlu diverifikasi ulang melalui
+          website resmi jurnal.
+        </strong>
+
+        <br><br>
+
+        Sebelum submit, periksa kembali website
+        penerbit, halaman jurnal, author guidelines,
+        APC dan status SCImago terbaru.
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     KONTAK
+========================================================= -->
+
+<section id="kontak">
+
+  <div class="container">
+
+    <div class="contact-box">
+
+      <div>
+
+        <h2>
+          FSTT ISTN Q-KOLEKSI
+        </h2>
+
+        <p>
+          Media edukasi publikasi ilmiah sebagai
+          hasil karya PKL di Laboratorium Komputer
+          FSTT ISTN.
+        </p>
+
+      </div>
+
+
+      <div class="contact-info">
+
+        <div class="contact-item">
+          👨‍🎓
+          <strong>Penulis:</strong>
+          Naufal Aldiansyah.P
+        </div>
+
+        <div class="contact-item">
+          🏫
+          <strong>Sekolah:</strong>
+          SMK NASIONAL DEPOK
+        </div>
+
+        <div class="contact-item">
+          💻
+          <strong>Tempat PKL:</strong>
+          Labkom FSTT ISTN
+        </div>
+
+        <div class="contact-item">
+          👨‍🏫
+          <strong>Pembimbing:</strong>
+          Riadi Marta Dinata
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+  <div class="container">
+
+    ©️ 2026
+    <strong>FSTT ISTN SCIENCE</strong>
+    —
+    Karya PKL Naufal Aldiansyah.P
+    di Labkom FSTT ISTN.
+
+    <br>
+
+    Bimbingan:
+    <strong>Riadi Marta Dinata</strong>
+
+    <br><br>
+
+    Website ini adalah media edukasi,
+    bukan sumber resmi akreditasi atau
+    biaya publikasi.
+
+  </div>
+
+</footer>
+
+
+<!-- =========================================================
+     BACK TO TOP
+========================================================= -->
+
+<button
+  class="top-btn"
+  id="topBtn"
+  title="Kembali ke atas">
+  ↑
+</button>
+
+
+<script>
+
+/* ============================================================
+   DATA JURNAL
+   ============================================================
+
+   Data di bawah diambil dari materi yang diberikan untuk
+   proyek website.
+
+   APC:
+   - Tidak diubah menjadi nominal Rupiah jika sumber tidak
+     menyediakan nilai Rupiah.
+   - Nominal yang terdapat pada materi dipertahankan.
+   - Semua data diberi peringatan untuk diverifikasi ulang.
+
+   ============================================================ */
+
+const journals = [
+
+{
+name:"Journal of Big Data",
+q:"Q1",
+country:"Switzerland",
+publisher:"Springer Nature",
+sjr:"1.964",
+h:"108",
+frequency:"Continuously",
+fields:["Big Data","Data Science","AI / Machine Learning","Cloud / Computing"],
+scope:"Big data analytics, data mining, machine learning, komputasi awan, arsitektur massively parallel processing, dan visualisasi data.",
+apc:"Gold Open Access — memiliki biaya APC dari Springer Nature. Nominal APC perlu diperiksa pada halaman resmi jurnal.",
+suitable:"Big Data, data mining, machine learning, cloud computing, data visualization.",
+official:"https://link.springer.com/journal/40537",
+scimago:"https://www.scimagojr.com/journalsearch.php?exact=no&q=40537&tip=sid",
+note:"Data sumber menyebut jurnal ini memiliki cakupan Big Data yang luas."
+},
+
+{
+name:"International Journal of Information Management Data Insights",
+q:"Q1",
+country:"Netherlands",
+publisher:"Elsevier B.V.",
+sjr:"1.784",
+h:"61",
+frequency:"Berkala",
+fields:["Data Science","Information Systems","AI / Machine Learning"],
+scope:"Studi empiris information management berbasis data, text/sentiment/image mining, jaringan sosial, serta AI/Machine Learning untuk pengambilan keputusan bisnis.",
+apc:"Gold Open Access — biaya standar Elsevier. Nominal APC perlu diperiksa pada website resmi.",
+suitable:"Data-driven information management, text mining, sentiment analysis, image mining, social networks dan AI bisnis.",
+official:"https://www.sciencedirect.com/journal/international-journal-of-information-management-data-insights",
+scimago:"https://www.scimagojr.com/",
+note:"Merupakan companion journal dari International Journal of Information Management."
+},
+
+{
+name:"Knowledge-Based Systems",
+q:"Q1",
+country:"Netherlands",
+publisher:"Elsevier B.V.",
+sjr:"1.753",
+h:"206",
+frequency:"Berkala",
+fields:["AI / Machine Learning","Information Systems"],
+scope:"Knowledge-based systems, intelligent decision support, recommender systems, swarm intelligence, knowledge engineering, dan aplikasi AI interdisipliner.",
+apc:"Hybrid — tersedia jalur subscription dan opsi Open Access berbayar. Periksa APC terbaru pada website resmi.",
+suitable:"AI, expert systems, recommender systems, knowledge engineering dan decision support.",
+official:"https://www.sciencedirect.com/journal/knowledge-based-systems",
+scimago:"https://www.scimagojr.com/",
+note:"Memiliki H-Index tinggi menurut data yang diberikan."
+},
+
+{
+name:"International Journal of Accounting Information Systems",
+q:"Q1",
+country:"United States",
+publisher:"Elsevier Inc.",
+sjr:"1.747",
+h:"74",
+frequency:"Triwulan / Berkala",
+fields:["Accounting / Finance","Information Systems"],
+scope:"Integrasi akuntansi dan teknologi informasi, audit sistem informasi, AI dalam akuntansi, HCI dalam sistem akuntansi, dan manajemen IT.",
+apc:"Hybrid — tersedia jalur subscription atau Open Access berbayar.",
+suitable:"Accounting Information Systems, audit IT, AI accounting dan HCI.",
+official:"https://www.sciencedirect.com/journal/international-journal-of-accounting-information-systems",
+scimago:"https://www.scimagojr.com/",
+note:"Lebih sesuai untuk penelitian yang menggabungkan akuntansi dan teknologi informasi."
+},
+
+{
+name:"Management Accounting Research",
+q:"Q1",
+country:"United States",
+publisher:"Academic Press / Elsevier",
+sjr:"1.625",
+h:"109",
+frequency:"Berkala",
+fields:["Accounting / Finance","Management"],
+scope:"Riset akuntansi manajemen menggunakan metode empiris seperti studi kasus, survei, eksperimen dan pemodelan analitikal.",
+apc:"Hybrid — tersedia jalur subscription dan opsi Open Access berbayar.",
+suitable:"Management accounting, accounting systems, organizational accounting dan analytical modelling.",
+official:"https://www.sciencedirect.com/journal/management-accounting-research",
+scimago:"https://www.scimagojr.com/",
+note:"Target yang lebih cocok untuk penelitian akuntansi manajemen."
+},
+
+{
+name:"IEEE Transactions on Services Computing",
+q:"Q1",
+country:"United States",
+publisher:"IEEE Inc.",
+sjr:"1.597",
+h:"102",
+frequency:"Berkala",
+fields:["Cloud / Computing","Information Systems","Security"],
+scope:"Service-Oriented Architecture, Web Services, integrasi proses bisnis, keamanan layanan web dan Utility Computing.",
+apc:"$2,800 USD untuk Open Access menurut data proyek. Jalur publikasi standar/subscription tidak menggunakan APC OA tersebut.",
+suitable:"Cloud computing, service computing, web services, SOA dan security.",
+official:"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4629386",
+scimago:"https://www.scimagojr.com/",
+note:"Nominal APC wajib dicek ulang pada IEEE sebelum submit."
+},
+
+{
+name:"IEEE Transactions on Big Data",
+q:"Q1",
+country:"United States",
+publisher:"IEEE Inc.",
+sjr:"1.535",
+h:"44",
+frequency:"Berkala",
+fields:["Big Data","Data Science","Security"],
+scope:"Teori, algoritma dan aplikasi Big Data, analitika, visualisasi, infrastruktur, keamanan, privasi dan aspek hukum Big Data.",
+apc:"$2,800 USD untuk Open Access menurut data proyek. Periksa kembali nominal dan kebijakan waiver IEEE.",
+suitable:"Big Data analytics, infrastructure, visualization, security dan privacy.",
+official:"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6687317",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber menyebut adanya kemungkinan potongan/pembebasan untuk negara tertentu."
+},
+
+{
+name:"Information Sciences",
+q:"Q1",
+country:"United States",
+publisher:"Elsevier Inc.",
+sjr:"1.507",
+h:"255",
+frequency:"Sangat frekuentif",
+fields:["AI / Machine Learning","Information Systems","Data Science"],
+scope:"Information engineering, knowledge engineering, intelligent systems dan aplikasi lintas disiplin.",
+apc:"Hybrid — tersedia jalur subscription dan opsi Open Access berbayar.",
+suitable:"Intelligent systems, information engineering, AI, knowledge engineering.",
+official:"https://www.sciencedirect.com/journal/information-sciences",
+scimago:"https://www.scimagojr.com/",
+note:"Memiliki H-Index tinggi menurut data yang diberikan."
+},
+
+{
+name:"International Journal of Cognitive Computing in Engineering",
+q:"Q1",
+country:"China",
+publisher:"KeAi Communications Co.",
+sjr:"1.482",
+h:"33",
+frequency:"Berkala",
+fields:["AI / Machine Learning","Engineering","Data Science"],
+scope:"Cognitive computing, data mining, pattern recognition dan NLP untuk masalah rekayasa dunia nyata.",
+apc:"Gold Open Access — dikelola oleh KeAi/Elsevier. Nominal APC perlu diverifikasi.",
+suitable:"Cognitive computing, NLP, pattern recognition, AI engineering.",
+official:"https://keaipublishing.com/en/journals/international-journal-of-cognitive-computing-in-engineering/",
+scimago:"https://www.scimagojr.com/",
+note:"Transdisipliner antara komputer, psikologi, linguistik dan neurosains."
+},
+
+{
+name:"Journal of Responsible Innovation",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Taylor & Francis Ltd.",
+sjr:"1.231",
+h:"46",
+frequency:"Berkala",
+fields:["Engineering","Digital Policy","Management"],
+scope:"Tata kelola dan penilaian normatif inovasi teknologi, etika, technology assessment, sustainability dan tata kelola sosial-teknis.",
+apc:"Gold Open Access sesuai ketentuan Taylor & Francis Open. Nominal APC perlu diperiksa.",
+suitable:"Responsible innovation, technology ethics, sustainability dan technology governance.",
+official:"https://www.tandfonline.com/journals/tjri20",
+scimago:"https://www.scimagojr.com/",
+note:"Lebih cocok untuk aspek sosial, etika dan tata kelola teknologi."
+},
+
+{
+name:"Journal of the Association for Information Science and Technology",
+q:"Q1",
+country:"United Kingdom",
+publisher:"John Wiley and Sons Ltd",
+sjr:"1.230",
+h:"181",
+frequency:"Bulanan / Berkala",
+fields:["Information Systems","Data Science"],
+scope:"Ilmu informasi, information retrieval, information discovery, penyimpanan, penyebaran dan aspek sosio-teknis informasi.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Information science, information retrieval, knowledge organization dan information policy.",
+official:"https://asistdl.onlinelibrary.wiley.com/journal/23301643",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber menyebut JASIST sebagai flagship journal ASIS&T."
+},
+
+{
+name:"Journal of Applied Accounting Research",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Emerald Group Publishing Ltd.",
+sjr:"1.225",
+h:"50",
+frequency:"Berkala",
+fields:["Accounting / Finance","Management"],
+scope:"Riset akuntansi terapan yang berfokus pada masalah praktis dalam organisasi dan masyarakat.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Applied accounting, finance, governance dan accounting policy.",
+official:"https://www.emeraldgrouppublishing.com/journal/jaar",
+scimago:"https://www.scimagojr.com/",
+note:"Lebih sesuai untuk riset accounting yang memiliki dampak praktis."
+},
+
+{
+name:"Decision Sciences",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Wiley-Blackwell Publishing Ltd",
+sjr:"1.204",
+h:"134",
+frequency:"Berkala",
+fields:["Management","Information Systems","Data Science"],
+scope:"Pengambilan keputusan manajerial interdisipliner, Sistem Informasi, Operations, Supply Chain dan Business Analytics.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Decision support, business analytics, information systems, operations dan supply chain.",
+official:"https://onlinelibrary.wiley.com/journal/15405915",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber menyebutnya sebagai jurnal bisnis internasional bidang Decision Sciences."
+},
+
+{
+name:"International Journal of Innovation Studies",
+q:"Q1",
+country:"China",
+publisher:"KeAi Publishing Communications Ltd.",
+sjr:"1.162",
+h:"30",
+frequency:"Berkala / Triwulan",
+fields:["Management","Engineering"],
+scope:"Teori dan praktik inovasi, innovation management, open innovation, sistem inovasi, ekonomi inovasi dan kewirausahaan.",
+apc:"Diamond Open Access — data sumber menyebut Gratis / NO APC.",
+suitable:"Innovation management, technology innovation, entrepreneurship dan open innovation.",
+official:"https://www.sciencedirect.com/journal/international-journal-of-innovation-studies",
+scimago:"https://www.scimagojr.com/",
+note:"Status APC perlu tetap dicek kembali sebelum submit."
+},
+
+{
+name:"Data Science and Management",
+q:"Q1",
+country:"China",
+publisher:"KeAi Communications Co.",
+sjr:"1.134",
+h:"27",
+frequency:"Triwulan / Quarterly",
+fields:["Data Science","AI / Machine Learning","Management"],
+scope:"Penerapan data science dalam bisnis, ekonomi, keuangan, kesehatan dan masyarakat, termasuk ML dan business analytics.",
+apc:"Diamond Open Access — data sumber menyebut Gratis / NO APC.",
+suitable:"Data science, machine learning, business analytics dan data-driven decision making.",
+official:"https://keaipublishing.com/en/journals/data-science-and-management/",
+scimago:"https://www.scimagojr.com/",
+note:"Status APC perlu diverifikasi ulang."
+},
+
+{
+name:"International Journal of Critical Infrastructure Protection",
+q:"Q1",
+country:"Netherlands",
+publisher:"Elsevier B.V.",
+sjr:"1.042",
+h:"56",
+frequency:"Berkala",
+fields:["Security","Network","Management"],
+scope:"Keamanan dan perlindungan infrastruktur kritis seperti telekomunikasi, energi, perbankan, transportasi dan IT.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Cybersecurity, critical infrastructure, telecom security dan IT security.",
+official:"https://www.sciencedirect.com/journal/international-journal-of-critical-infrastructure-protection",
+scimago:"https://www.scimagojr.com/",
+note:"Cocok untuk topik keamanan infrastruktur kritis."
+},
+
+{
+name:"Quality Technology and Quantitative Management",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Taylor & Francis Ltd.",
+sjr:"0.900",
+h:"33",
+frequency:"Berkala",
+fields:["Management","Data Science"],
+scope:"Quality management, reliability, queuing systems dan statistik terapan untuk masalah manajemen industri.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Quality management, statistics, reliability dan quantitative management.",
+official:"https://www.tandfonline.com/journals/ttqm20",
+scimago:"https://www.scimagojr.com/",
+note:"Lebih cocok untuk riset kuantitatif dan manajemen kualitas."
+},
+
+{
+name:"Journal of Engineering and Technology Management",
+q:"Q1",
+country:"Netherlands",
+publisher:"Elsevier B.V.",
+sjr:"0.863",
+h:"84",
+frequency:"Triwulan / Berkala",
+fields:["Engineering","Management"],
+scope:"Manajemen R&D, pengembangan produk, inovasi teknologi dan perencanaan strategis yang menghubungkan engineering dan management.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Technology management, engineering management, R&D dan innovation.",
+official:"https://www.sciencedirect.com/journal/journal-of-engineering-and-technology-management",
+scimago:"https://www.scimagojr.com/",
+note:"Menjembatani bidang teknologi dengan fungsi bisnis dan organisasi."
+},
+
+{
+name:"Big Data Research",
+q:"Q1",
+country:"United States",
+publisher:"Elsevier Inc.",
+sjr:"0.843",
+h:"51",
+frequency:"Berkala / Cepat",
+fields:["Big Data","Data Science","Security"],
+scope:"Fondasi, platform dan teknologi Big Data serta penerapannya dalam berbagai domain.",
+apc:"Hybrid — jalur subscription dan opsi Open Access berbayar.",
+suitable:"Big Data platform, analytics, data security dan interdisciplinary data applications.",
+official:"https://www.sciencedirect.com/journal/big-data-research",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber menyebut fokus pada proses review yang cepat."
+},
+
+{
+name:"Journal of Data and Information Quality",
+q:"Q1",
+country:"United States",
+publisher:"Association for Computing Machinery",
+sjr:"0.797",
+h:"36",
+frequency:"Triwulan / Berkala",
+fields:["Data Science","Information Systems"],
+scope:"Data quality dan information quality, accuracy, completeness, data cleansing, data governance dan evaluasi data.",
+apc:"Hybrid / ACM Open — kebijakan biaya bergantung pada ACM Open Agreement dan kebijakan ACM.",
+suitable:"Data quality, data governance, data cleansing dan information quality.",
+official:"https://dl.acm.org/journal/jdiq",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber menyebut menerima experience papers dan vision papers."
+},
+
+{
+name:"Enterprise Information Systems",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Taylor & Francis Ltd.",
+sjr:"0.790",
+h:"69",
+frequency:"Kontinu / Berkala",
+fields:["Information Systems","Management"],
+scope:"Integrasi sistem informasi perusahaan, supply chain global, aplikasi komputer, ilmu matematika dan manajemen operasi.",
+apc:"Hybrid — jalur subscription dan opsi Open Access Taylor & Francis Open Select.",
+suitable:"Enterprise information systems, ERP, supply chain dan business information systems.",
+official:"https://www.tandfonline.com/journals/teis20",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber mencantumkan acceptance rate sekitar 5%; angka tersebut tetap perlu diverifikasi."
+},
+
+{
+name:"Data & Knowledge Engineering",
+q:"Q1",
+country:"Netherlands",
+publisher:"Elsevier B.V.",
+sjr:"0.780",
+h:"99",
+frequency:"Berkala",
+fields:["Data Science","Information Systems","AI / Machine Learning"],
+scope:"Prinsip desain dan penerapan database systems, knowledgebase systems serta interaksi kedua bidang tersebut.",
+apc:"$2,670 USD menurut data proyek untuk model Hybrid; jalur subscription dapat berbeda.",
+suitable:"Database, knowledge systems, data engineering dan knowledge management.",
+official:"https://www.sciencedirect.com/journal/data-and-knowledge-engineering",
+scimago:"https://www.scimagojr.com/",
+note:"Nominal APC wajib diverifikasi pada halaman resmi Elsevier."
+},
+
+{
+name:"Logistics",
+q:"Q1",
+country:"Switzerland",
+publisher:"MDPI",
+sjr:"0.774",
+h:"39",
+frequency:"Continuous",
+fields:["Logistics","Management","Data Science"],
+scope:"Logistik dan Supply Chain Management, autonomous delivery, Big Data analytics, green logistics, blockchain dan Industry 4.0.",
+apc:"CHF 1,500 menurut data proyek. Full Open Access. Nominal dan kebijakan terbaru wajib diperiksa.",
+suitable:"Logistics, supply chain, autonomous delivery, blockchain dan Industry 4.0.",
+official:"https://www.mdpi.com/journal/logistics",
+scimago:"https://www.scimagojr.com/",
+note:"Gunakan sumber resmi MDPI untuk verifikasi biaya."
+},
+
+{
+name:"Journal of Intelligent Decision Making and Information Science",
+q:"Q1",
+country:"Romania",
+publisher:"Nexora Academic Press",
+sjr:"0.771",
+h:"6",
+frequency:"1 volume per tahun / Continuous",
+fields:["AI / Machine Learning","Information Systems","Management"],
+scope:"Decision Sciences, AI/ML dan Information Systems untuk pengambilan keputusan berbasis data dan efisiensi operasional.",
+apc:"EUR 1,200 menurut data proyek sebagai harga promo hingga Mei 2026; normal EUR 2,000 menurut sumber yang diberikan.",
+suitable:"AI decision support, machine learning, information systems dan operational decision making.",
+official:"https://jidmis.org",
+scimago:"https://www.scimagojr.com/",
+note:"Informasi harga promo bersifat sangat temporal dan wajib dicek ulang."
+},
+
+{
+name:"Journal of Global Information Management",
+q:"Q1",
+country:"United States",
+publisher:"IGI Global Publishing",
+sjr:"0.742",
+h:"55",
+frequency:"Continuous Volume",
+fields:["Information Systems","Management"],
+scope:"Manajemen sumber daya teknologi informasi global, strategi TI serta dampak organisasi dan manajerial.",
+apc:"$4,500 USD menurut data proyek untuk Full Gold Open Access.",
+suitable:"Global IT management, IT strategy, organizational technology dan international information systems.",
+official:"https://www.igi-global.com/journal/journal-global-information-management/1070",
+scimago:"https://www.scimagojr.com/",
+note:"Nominal APC harus dikonfirmasi pada halaman resmi IGI Global."
+},
+
+{
+name:"Journal of Information Systems",
+q:"Q1",
+country:"United States",
+publisher:"American Accounting Association",
+sjr:"0.731",
+h:"52",
+frequency:"3 isu per tahun",
+fields:["Accounting / Finance","Information Systems"],
+scope:"Accounting Information Systems, integrasi accounting dan IT, audit serta HCI dalam AIS.",
+apc:"$3,400 USD menurut data proyek untuk opsi Hybrid Gold Open Access; publikasi subscription dapat berbeda.",
+suitable:"Accounting Information Systems, AIS, IT audit dan HCI.",
+official:"https://aaahq.org/Research/Journals/Journal-of-Information-Systems",
+scimago:"https://www.scimagojr.com/",
+note:"Nominal APC perlu diverifikasi langsung pada AAA."
+},
+
+{
+name:"Journal of High Technology Management Research",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Elsevier Ltd.",
+sjr:"0.729",
+h:"59",
+frequency:"2 isu per tahun",
+fields:["Management","Engineering"],
+scope:"Emerging technologies, inovasi produk dan layanan teknologi tinggi serta strategi manajemen perusahaan teknologi.",
+apc:"$2,600 USD menurut data proyek untuk model Hybrid; jalur subscription dapat berbeda.",
+suitable:"Technology management, high-tech innovation dan technology strategy.",
+official:"https://www.sciencedirect.com/journal/journal-of-high-technology-management-research",
+scimago:"https://www.scimagojr.com/",
+note:"Periksa APC terbaru pada halaman resmi Elsevier."
+},
+
+{
+name:"International Journal of Systems Science: Operations and Logistics",
+q:"Q1",
+country:"United Kingdom",
+publisher:"Taylor & Francis Ltd.",
+sjr:"0.688",
+h:"36",
+frequency:"Berkala",
+fields:["Logistics","Management"],
+scope:"Operations research, operations management, logistics, supply chain, stochastic/deterministic modelling dan optimasi.",
+apc:"Hybrid — jalur subscription dan opsi Open Access Taylor & Francis Open Select.",
+suitable:"Operations research, optimization, logistics dan supply chain.",
+official:"https://www.tandfonline.com/journals/tsyb20",
+scimago:"https://www.scimagojr.com/",
+note:"Pastikan model penelitian sesuai dengan fokus operations dan logistics."
+},
+
+{
+name:"Digital Policy, Regulation and Governance",
+q:"Q2",
+country:"United Kingdom",
+publisher:"Emerald Publishing",
+sjr:"0.674",
+h:"48",
+frequency:"6 isu per tahun",
+fields:["Digital Policy","Security","Information Systems"],
+scope:"Kebijakan digital, regulasi, dampak ICT terhadap ekonomi dan masyarakat, AI governance, cybersecurity dan Big Data.",
+apc:"Hybrid — jalur Green Open Access/subscription dan opsi Gold Open Access berbayar.",
+suitable:"Digital policy, AI governance, cybersecurity, regulation dan big data policy.",
+official:"https://www.emeraldgrouppublishing.com/journal/dprg",
+scimago:"https://www.scimagojr.com/",
+note:"Data sumber mencantumkan batas kata maksimal 8.000 kata."
+}
+
+];
+
+
+/* ============================================================
+   RENDER JOURNAL
+============================================================ */
+
+const journalGrid =
+  document.getElementById("journalGrid");
+
+const searchInput =
+  document.getElementById("searchInput");
+
+const quartileFilter =
+  document.getElementById("quartileFilter");
+
+const fieldFilter =
+  document.getElementById("fieldFilter");
+
+const resultCount =
+  document.getElementById("resultCount");
+
+
+function renderJournals(){
+
+  const keyword =
+    searchInput.value.toLowerCase().trim();
+
+  const q =
+    quartileFilter.value;
+
+  const field =
+    fieldFilter.value;
+
+
+  const filtered =
+    journals.filter(journal=>{
+
+      const searchable = `
+        ${journal.name}
+        ${journal.country}
+        ${journal.publisher}
+        ${journal.scope}
+        ${journal.suitable}
+        ${journal.fields.join(" ")}
+      `.toLowerCase();
+
+
+      const matchKeyword =
+        !keyword ||
+        searchable.includes(keyword);
+
+
+      const matchQ =
+        q === "all" ||
+        journal.q === q;
+
+
+      const matchField =
+        field === "all" ||
+        journal.fields.includes(field);
+
+
+      return (
+        matchKeyword &&
+        matchQ &&
+        matchField
+      );
+
+    });
+
+
+  resultCount.textContent =
+    `Menampilkan ${filtered.length} dari ${journals.length} jurnal.`;
+
+
+  if(filtered.length===0){
+
+    journalGrid.innerHTML = `
+
+      <div class="empty">
+
+        <div style="font-size:42px;">
+          🔎
+        </div>
+
+        <h3>
+          Jurnal tidak ditemukan
+        </h3>
+
+        <p>
+          Coba gunakan kata kunci atau filter
+          bidang yang berbeda.
+        </p>
+
+      </div>
+
+    `;
+
+    return;
+  }
+
+
+  journalGrid.innerHTML =
+    filtered.map(journal=>`
+
+      <article class="journal-card">
+
+        <div class="journal-top">
+
+          <div>
+
+            <div class="journal-title">
+              ${journal.name}
+            </div>
+
+            <div class="journal-country">
+              🌍 ${journal.country}
+              • ${journal.publisher}
+            </div>
+
+          </div>
+
+          <div class="badge ${journal.q.toLowerCase()}">
+            ${journal.q}
+          </div>
+
+        </div>
+
+
+        <div class="journal-scope">
+
+          <strong>
+            Scope utama:
+          </strong>
+
+          <br>
+
+          ${journal.scope}
+
+        </div>
+
+
+        <div class="journal-details">
+
+          <div class="detail">
+
+            <span class="detail-label">
+              SJR 2025
+            </span>
+
+            ${journal.sjr}
+
+          </div>
+
+
+          <div class="detail">
+
+            <span class="detail-label">
+              H-Index
+            </span>
+
+            ${journal.h}
+
+          </div>
+
+
+          <div class="detail">
+
+            <span class="detail-label">
+              Waktu Terbit
+            </span>
+
+            ${journal.frequency}
+
+          </div>
+
+
+          <div class="detail">
+
+            <span class="detail-label">
+              Cocok untuk topik
+            </span>
+
+            ${journal.suitable}
+
+          </div>
+
+
+          <div class="detail">
+
+            <span class="detail-label">
+              Informasi APC
+            </span>
+
+            ${journal.apc}
+
+          </div>
+
+
+          <div class="detail">
+
+            <span class="detail-label">
+              Catatan Kehati-hatian
+            </span>
+
+            ${journal.note}
+
+          </div>
+
+
+          <div class="detail">
+
+            <span class="detail-label">
+              Terakhir perlu diverifikasi
+            </span>
+
+            Periksa kembali sebelum submit.
+
+          </div>
+
+        </div>
+
+
+        <div class="journal-actions">
+
+          <a
+            class="btn btn-primary"
+            href="${journal.official}"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            🌐 Kunjungi Jurnal
+
+          </a>
+
+
+          <a
+            class="btn btn-outline"
+            href="${journal.scimago}"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            📊 Cek SCImago
+
+          </a>
+
+        </div>
+
+      </article>
+
+    `).join("");
+
+}
+
+
+/* ============================================================
+   SEARCH + FILTER
+============================================================ */
+
+searchInput.addEventListener(
+  "input",
+  renderJournals
+);
+
+quartileFilter.addEventListener(
+  "change",
+  renderJournals
+);
+
+fieldFilter.addEventListener(
+  "change",
+  renderJournals
+);
+
+
+/* ============================================================
+   STATISTIK
+============================================================ */
+
+const q1Count =
+  journals.filter(j=>j.q==="Q1").length;
+
+const q2Count =
+  journals.filter(j=>j.q==="Q2").length;
+
+
+document.getElementById("totalJournals")
+  .textContent = journals.length;
+
+document.getElementById("totalQ1")
+  .textContent = q1Count;
+
+document.getElementById("totalQ2")
+  .textContent = q2Count;
+
+
+/* ============================================================
+   INITIAL RENDER
+============================================================ */
+
+renderJournals();
+
+
+/* ============================================================
+   MOBILE MENU
+============================================================ */
+
+const menuBtn =
+  document.getElementById("menuBtn");
+
+const navLinks =
+  document.getElementById("navLinks");
+
+
+menuBtn.addEventListener(
+  "click",
+  ()=>{
+    navLinks.classList.toggle("active");
+  }
+);
+
+
+document.querySelectorAll(".nav-links a")
+.forEach(link=>{
+
+  link.addEventListener(
+    "click",
+    ()=>{
+      navLinks.classList.remove("active");
+    }
+  );
+
+});
+
+
+/* ============================================================
+   DARK MODE
+============================================================ */
+
+const themeBtn =
+  document.getElementById("themeBtn");
+
+
+const savedTheme =
+  localStorage.getItem("fstt-theme");
+
+
+if(savedTheme==="dark"){
+
+  document.body.classList.add("dark");
+
+  themeBtn.textContent="☀";
+
+}
+
+
+themeBtn.addEventListener(
+  "click",
+  ()=>{
+
+    document.body.classList.toggle("dark");
+
+    const dark =
+      document.body.classList.contains("dark");
+
+
+    themeBtn.textContent =
+      dark ? "☀" : "☾";
+
+
+    localStorage.setItem(
+      "fstt-theme",
+      dark ? "dark" : "light"
+    );
+
+  }
+);
+
+
+/* ============================================================
+   BACK TO TOP
+============================================================ */
+
+const topBtn =
+  document.getElementById("topBtn");
+
+
+window.addEventListener(
+  "scroll",
+  ()=>{
+
+    if(window.scrollY>500){
+
+      topBtn.classList.add("show");
+
+    }else{
+
+      topBtn.classList.remove("show");
+
+    }
+
+  }
+);
+
+
+topBtn.addEventListener(
+  "click",
+  ()=>{
+
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
+    });
+
+  }
+);
+
+
+/* ============================================================
+   ACTIVE NAVIGATION
+============================================================ */
+
+const sections =
+  document.querySelectorAll("section[id]");
+
+const navItems =
+  document.querySelectorAll(".nav-links a");
+
+
+window.addEventListener(
+  "scroll",
+  ()=>{
+
+    let current="";
+
+    sections.forEach(section=>{
+
+      const top =
+        section.offsetTop - 150;
+
+      if(window.scrollY>=top){
+
+        current =
+          section.getAttribute("id");
+
+      }
+
+    });
+
+
+    navItems.forEach(link=>{
+
+      link.style.color="";
+
+      if(
+        link.getAttribute("href") ===
+        "#" + current
+      ){
+
+        link.style.color =
+          "var(--coral)";
+
+      }
+
+    });
+
+  }
+);
+
+</script>
+
+</body>
+</html>
